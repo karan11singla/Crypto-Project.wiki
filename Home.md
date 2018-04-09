@@ -4,7 +4,7 @@ Welcome to the Crypto-Project wiki!
 Functions To Do:
 
 SHA3
-BytePad function
+BytePad function \n
 Encode_String
 Left_encode
 Right_encode
